@@ -1,0 +1,329 @@
+{
+  "intents": [
+    {
+      "tag": "greeting1",
+      "patterns": [
+        "halo", "hai", "hi", "hello", "hey", "permisi", "halo kak", "hai kak", "halo min", "hai min",
+        "hello admin", "permisi kak", "permisi admin", "halo butik", "hai butik alyn", "hello butik alyn",
+        "halo admin", "hai admin", "hey min", "hey admin", "halo bro", "halo sis", "haii", "halo mbak",
+        "hai mbak", "halo mas", "permisi min", "halo say", "hai sista", "halo bund"
+      ],
+      "responses": [
+        "Halo! Selamat datang di Butik Alyn. Ada yang bisa saya bantu?",
+        "Hai! Terima kasih sudah menghubungi Butik Alyn. Apa yang bisa saya bantu hari ini?"
+      ]
+    },
+    {
+      "tag": "greeting2",
+      "patterns": [
+        "selamat pagi","pagi kak","pagi min","pagi admin","selamat pagi kak","halo selamat pagi",
+        "pagi ya","pagi butik alyn","pagi mau tanya","pagi mau order","pagii","pagi uyy",
+        "morning","pagi","pagi kakak","selamat pagi admin","halo pagi","pagi say",
+        "morning mbak","morning mas","pagi mas","selamat pagi teman","morning kak",
+        "pagi bestie","met pagi","pagi bro","pagi sis","selamat pagi mbak","pagi cuy","pagi mbak"
+      ],
+      "responses": [
+        "Selamat pagi! Selamat datang di Butik Alyn. Ada yang bisa saya bantu?",
+        "Selamat pagi! Terima kasih sudah menghubungi Butik Alyn. Apa yang bisa saya bantu hari ini?"
+      ]
+    },
+    {
+      "tag": "greeting3",
+      "patterns": [
+        "selamat siang", "siang kak", "siang min", "siang admin", "selamat siang kak", "halo selamat siang",
+        "siang ya", "siang butik alyn", "siang mau tanya", "siang mau order", "siangg", "siang uyy",
+        "good afternoon", "siang", "siang kakak", "selamat siang admin", "halo siang", "siang say",
+        "good afternoon mbak", "good afternoon mas", "siang mas", "selamat siang teman", "good afternoon kak",
+        "siang bestie", "met siang", "siang bro", "siang sis", "selamat siang mbak", "siang cuy", "siang mbak"
+      ],
+      "responses": [
+        "Selamat siang! Selamat datang di Butik Alyn. Ada yang bisa saya bantu?",
+        "Selamat siang! Terima kasih sudah menghubungi Butik Alyn. Apa yang bisa saya bantu hari ini?"
+      ]
+    },
+    {
+      "tag": "greeting4",
+      "patterns": [
+        "selamat sore", "sore kak", "sore min", "sore admin", "selamat sore kak", "halo selamat sore",
+        "sore ya", "sore butik alyn", "sore mau tanya", "sore mau order", "soree", "sore uyy",
+        "good evening", "sore", "sore kakak", "selamat sore admin", "halo sore", "sore say",
+        "good evening mbak", "good evening mas", "sore mas", "selamat sore teman", "good evening kak",
+        "sore bestie", "met sore", "sore bro", "sore sis", "selamat sore mbak", "sore cuy", "sore mbak"
+      ],
+      "responses": [
+        "Selamat sore! Selamat datang di Butik Alyn. Ada yang bisa saya bantu?",
+        "Selamat sore! Terima kasih sudah menghubungi Butik Alyn. Apa yang bisa saya bantu hari ini?"
+      ]
+    },
+    {
+      "tag": "greeting5",
+      "patterns": [
+        "selamat malam", "malam kak", "malam min", "malam admin", "selamat malam kak", "halo selamat malam",
+        "malam ya", "malam butik alyn", "malam mau tanya", "malam mau order", "malamm", "malam uyy",
+        "good night", "malam", "malam kakak", "selamat malam admin", "halo malam", "malam say",
+        "good night mbak", "good night mas", "malam mas", "selamat malam teman", "good night kak",
+        "malam bestie", "met malam", "malam bro", "malam sis", "selamat malam mbak", "malam cuy", "malam mbak"
+      ],
+      "responses": [
+        "Selamat malam! Selamat datang di Butik Alyn. Ada yang bisa saya bantu?",
+        "Selamat malam! Terima kasih sudah menghubungi Butik Alyn. Apa yang bisa saya bantu hari ini?"
+      ]
+    },
+    {
+      "tag": "greeting6",
+      "patterns": [
+        "assalamualaikum", "assalamualaikum kak", "assalamualaikum min", "assalamualaikum admin", "assalamualaikum butik alyn",
+        "salam", "salam kak", "salam admin", "assalamu alaikum", "assalamu'alaikum",
+        "assalamualaikum say", "assalamualaikum bro", "assalamualaikum sis", "salam say", "salam bro",
+        "salam sis", "assalamualaikum mbak", "assalamualaikum mas", "assalamualaikum bunda", "assalamualaikum bund",
+        "assalamualaikum sist", "assalamualaikum sista", "assalamualaikum gan", "assalamualaikum mimin", "assalamualaikum wr wb",
+        "salam kenal", "assalamualaikum permisi", "assalamualaikum mau tanya", "assalamualaikum mau order", "assalamualaykum"
+      ],
+      "responses": [
+        "Waalaikumsalam! Selamat datang di Butik Alyn. Ada yang bisa saya bantu?",
+        "Waalaikumsalam! Terima kasih sudah menghubungi Butik Alyn. Apa yang bisa saya bantu hari ini?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "dadah", "sampai jumpa", "selamat tinggal", "bye bye", "see you", "sampai bertemu lagi",
+        "sudah dulu ya", "pamit dulu", "pergi dulu ya", "dah", "bye kak", "bye min", "bye admin", "sampai nanti",
+        "sampai ketemu lagi", "pergi dulu kak", "pamit dulu kak", "selamat jalan", "sampai jumpa nanti",
+        "sampai jumpa bro", "sampai jumpa sis", "bye bro", "bye sis", "bye mbak", "bye mas",
+        "see you kak", "see you min", "sampai jumpa mbak", "sampai jumpa kak"
+      ],
+      "responses": [
+        "Sampai jumpa! Terima kasih sudah menghubungi Butik Alyn.",
+        "Bye! Semoga informasinya bermanfaat ya.",
+        "Terima kasih sudah berkunjung. Sampai jumpa lagi!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "terima kasih", "makasih", "thanks", "thank you", "makasih banyak", "terima kasih banyak",
+        "thanks ya", "makasih ya kak", "oke makasih", "baik, terima kasih", "makasih min",
+        "thanks kak", "thanks admin", "thank you so much", "makasih bro", "makasih sis",
+        "makasih banyak kak", "terima kasih kak", "thank you kak", "terima kasih admin",
+        "thanks bro", "thanks sis", "makasih mbak", "makasih mas", "terima kasih mbak",
+        "thanks mbak", "makasih say", "makasih bund", "oke thanks", "siap makasih"
+      ],
+      "responses": [
+        "Sama-sama! Senang bisa membantu.",
+        "Terima kasih kembali! Ada yang lain yang bisa dibantu?",
+        "Dengan senang hati! Jangan ragu bertanya lagi ya."
+      ]
+    },
+    {
+      "tag": "product_info",
+      "patterns": [
+        "produk apa saja yang dijual","jual apa saja","ada produk apa","koleksi apa yang tersedia","barang apa yang dijual",
+        "apa saja yang dijual di butik alyn","mau lihat produk","katalog produk","list produk","daftar produk",
+        "lihat koleksi","informasi produk","produk terbaru","produk rekomendasi","apa aja koleksinya",
+        "tampilkan produk","produk tersedia","apa saja koleksinya","produk butik alyn","produk sekarang",
+        "tampilkan koleksi","lihat barang","produk online","informasi koleksi","produk terbaru butik",
+        "koleksi sekarang","barang tersedia","produk fashion","tampilkan katalog","koleksi butik"
+      ],
+      "responses": [
+        "Butik Alyn menyediakan berbagai koleksi busana wanita seperti dress casual, dress pesta, kebaya, hingga aksesoris fashion."
+      ]
+    },
+    {
+      "tag": "price",
+      "patterns": [
+        "berapa harganya","harga produk","price list","daftar harga","kisaran harga",
+        "range harga","harga mulai dari berapa","harga terjangkau","kisaran harganya berapa?","boleh tau harganya?",
+        "info harga","harga dress","harga aksesoris","harga kebaya","harga terbaru",
+        "harga sekarang","harga murah","berapa biaya","harga resmi","harga katalog",
+        "tanya harga","harga tiap produk","harga butik","harga online","harga dress casual",
+        "harga dress pesta","harga aksesoris terbaru","harga kebaya terbaru","harga diskon","harga promo"
+      ],
+      "responses": [
+        "Harga produk kami sangat bervariasi.\n👗 Dress casual: mulai dari Rp150.000 - Rp1.000.000\nTampil santai, stylish, dan tetap menawan!\n💃 Dress pesta: mulai dari Rp200.000 - Rp2.000.000\nBuat setiap mata tertuju padamu di acara spesial!\n👘 Kebaya: mulai dari Rp150.000 - Rp800.000\nPesona klasik dan elegan untuk setiap momen!\n💍 Aksesoris fashion wanita: mulai dari Rp10.000 - Rp200.000\nSentuhan cantik yang bikin penampilanmu makin lengkap!"
+      ]
+    },
+    {
+      "tag": "stock_size",
+      "patterns": [
+        "ukuran apa saja","size apa yang tersedia","ada ukuran xl","stok masih ada","ready stock",
+        "apakah tersedia","ada size s","ada size m","ada size l","masih ada stok",
+        "ukuran lengkap","size lengkap","apa saja ukuran","stok tersedia","ada stok sekarang",
+        "ada ukuran xxl","informasi stok","size butik alyn","stok ready","stok masih lengkap",
+        "stok tersedia sekarang","cek ukuran","size tersedia","ada stock","size ready",
+        "size sekarang","stok update","cek stock","stok produk","size lengkap tersedia"
+      ],
+      "responses": [
+        "Kami menyediakan ukuran lengkap dari S, M, L, XL, hingga XXL."
+      ]
+    },
+    {
+      "tag": "material",
+      "patterns": [
+        "bahan apa","materialnya apa","kainnya apa","terbuat dari apa","jenis kain",
+        "apakah adem","nyaman tidak","katun atau apa","kualitas bahan","awet tidak",
+        "bahan berkualitas","kain butik alyn","apa bahannya","informasi bahan","kain nyaman",
+        "bahan premium","jenis kain apa saja","nyaman dipakai","bagus tidak bahannya","material butik alyn",
+        "material dress","kualitas kain","bahan dress pesta","bahan kebaya","bahan aksesoris",
+        "informasi material","kain premium","material nyaman","jenis kain dress","jenis kain aksesoris"
+      ],
+      "responses": [
+        "Produk kami menggunakan bahan premium seperti cotton combed, rayon, chiffon, satin, brokat, tulle, dan lace berkualitas, sehingga nyaman dipakai, tampak elegan, dan cocok untuk berbagai acara."
+      ]
+    },
+    {
+      "tag": "order",
+      "patterns": [
+        "cara pesan","bagaimana cara order","cara pembelian","cara beli","gimana cara pesan",
+        "mau order","langkah pemesanan","prosedur order","mau pesan","cara checkout",
+        "order sekarang","pesan produk","cara order online","cara beli online","pesan butik alyn",
+        "cara pemesanan lengkap","bagaimana beli","pesan sekarang","mau beli","order via wa",
+        "order online","cara beli barang","pesan dress","pesan aksesoris","pesan kebaya",
+        "langkah order","cara pesan dress","cara pesan aksesoris","cara pesan kebaya","prosedur pemesanan"
+      ],
+      "responses": [
+        "Cara pemesanan: 1) Pilih produk, 2) Tentukan ukuran & warna, 3) Kirim pesanan via WA 0812-3456-7890, 4) Konfirmasi pembayaran, 5) Pesanan dikirim."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "metode pembayaran","bayar pakai apa","bisa transfer","terima gopay","terima shopeePay",
+        "bisa ovo","ada cod","pembayaran apa saja","payment method","bank apa saja",
+        "cara bayar","opsi pembayaran","transfer bank","e-wallet apa saja","bisa bayar pakai apa",
+        "metode bayar","bayar dengan apa","pembayaran butik alyn","pilihan bayar","pembayaran online",
+        "bayar online","cara pembayaran","metode transfer","pembayaran via gopay","pembayaran via ovo",
+        "pembayaran via dana","cara bayar cod","pilihan metode bayar","cara transfer","bayar lewat bank"
+      ],
+      "responses": [
+        "Metode pembayaran: Transfer Bank (BCA, Mandiri, BRI, BNI), E-Wallet (GoPay, OVO, DANA, ShopeePay), dan COD untuk area Bandar Lampung."
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": [
+        "pengiriman kemana","ekspedisi apa","pakai jne bisa","same day bisa","estimasi pengiriman",
+        "lama pengiriman","kapan sampai","kirim ke luar kota","jasa kirim","jasa pengiriman",
+        "pengiriman butik alyn","berapa lama kirim","kirim cepat","pakai j&t bisa","pakai sicepat",
+        "pakai grab","pakai gojek","pengiriman online","ekspedisi tersedia","ongkir berapa",
+        "pengiriman sekarang","estimasi sampai","jasa antar","pengiriman express","pengiriman cepat",
+        "ongkir murah","cek ekspedisi","estimasi waktu kirim","kirim hari ini","pengiriman ke seluruh indonesia"
+      ],
+      "responses": [
+        "Kami bekerjasama dengan JNE, J&T, SiCepat, Anteraja, dan Grab/Gojek untuk same day. Pengiriman ke seluruh Indonesia!"
+      ]
+    },
+    {
+      "tag": "promo",
+      "patterns": [
+        "ada promo","diskon apa","ada potongan harga","voucher ada","kode promo",
+        "gratis ongkir kapan","promo hari ini","special offer","penawaran khusus","cashback ada",
+        "promo terbaru","diskon hari ini","ada diskon","tawaran menarik","promo butik alyn",
+        "voucher diskon","ada harga spesial","promo limited","promo eksklusif","penawaran menarik hari ini",
+        "promo dress","promo kebaya","promo aksesoris","diskon tambahan","promo online",
+        "kode voucher","promo minggu ini","promo bulan ini","diskon spesial","tawaran khusus"
+      ],
+      "responses": [
+        "Promo saat ini: Diskon 20% pembelian pertama, Gratis ongkir min. belanja Rp200.000, dan Buy 2 Get 1 untuk aksesoris bros!"
+      ]
+    },
+    {
+      "tag": "operational_hours",
+      "patterns": [
+        "jam buka","jam operasional","buka jam berapa","tutup jam berapa","hari apa buka",
+        "minggu buka","sabtu buka","jadwal operasional","waktu operasional","buka 24 jam",
+        "jam kerja","operasional butik","jadwal toko","buka kapan","tutup kapan",
+        "jam buka butik","waktu buka","waktu tutup","jam operasional hari ini","jadwal buka tutup",
+        "buka butik","buka online","buka weekend","buka weekday","operasional hari ini",
+        "jadwal buka","jam kerja butik","toko buka jam berapa","jam tutup","buka sekarang"
+      ],
+      "responses": [
+        "Jam operasional: Senin-Sabtu 09.00-21.00 WIB, Minggu 10.00-18.00 WIB. Pemesanan online bisa 24 jam!"
+      ]
+    },
+    {
+      "tag": "return_exchange",
+      "patterns": [
+        "bisa tukar barang?","bagaimana cara retur?","barang rusak bisa dikembalikan?","ukuran tidak cocok bisa ditukar?","return policy",
+        "prosedur retur","garansi produk","cara pengembalian barang","mau tukar ukuran","bisa refund atau retur?",
+        "tukar barang","retur barang","pengembalian produk","barang tidak sesuai","return barang",
+        "garansi butik","tukar ukuran","proses retur","cara klaim retur","cara tukar barang",
+        "barang rusak","retur online","prosedur pengembalian","tukar produk","klaim garansi",
+        "retur dress","retur aksesoris","retur kebaya","pengembalian dress","pengembalian aksesoris"
+      ],
+      "responses": [
+        "Jika produk tidak sesuai atau ukuran tidak cocok, kamu bisa melakukan retur atau tukar barang dalam 3x24 jam setelah diterima. Silakan hubungi WA 0812-3456-7890 untuk prosedur lebih lanjut."
+      ]
+    },
+    {
+      "tag": "boutique_location",
+      "patterns": [
+        "alamat butik","dimana butik alyn","lokasi toko","toko offline","bisa datang langsung",
+        "maps butik","alamat lengkap butik alyn","butiknya dimana ya","lokasi butik alyn dimana","ada toko fisik tidak",
+        "alamat toko","lokasi butik alyn","toko butik alyn","alamat butik offline","peta butik",
+        "lokasi offline butik","alamat lengkap toko","toko butik alyn dimana","maps toko","butik alyn offline",
+        "alamat butik allyn","lokasi butik","toko butik","butik offline","alamat lengkap butik",
+        "lokasi tepat","peta toko","toko offline butik","alamat fisik butik","lokasi map"
+      ],
+      "responses": [
+        "Alamat Butik Alyn: Jl. Pahlawan No.123, Bandar Lampung. Kamu bisa datang langsung atau cek lokasi via Google Maps."
+      ]
+    },
+    {
+      "tag": "appointment_booking",
+      "patterns": [
+        "bisa booking fitting","jadwal coba baju","booking appointment","bisa datang untuk fitting","coba dress offline",
+        "booking coba baju","mau fitting dulu","atur jadwal fitting","janji temu fitting","booking ke butik",
+        "booking jadwal","jadwal fitting","fitting appointment","coba baju offline","booking offline",
+        "atur jadwal datang","jadwal datang butik","janji fitting","booking jadwal butik","buat janji fitting",
+        "booking dress","booking kebaya","booking aksesoris","fitting sekarang","jadwal fitting hari ini",
+        "booking online","booking via wa","atur jadwal online","janji coba baju","buat jadwal fitting"
+      ],
+      "responses": [
+        "Kamu bisa booking jadwal fitting di butik Alyn melalui WA 0812-3456-7890. Pastikan pilih tanggal dan jam yang tersedia ya!"
+      ]
+    },
+    {
+      "tag": "social_media_update",
+      "patterns": [
+        "instagram butik","update tiktok","foto terbaru butik","konten terbaru di media sosial","akun instagram butik",
+        "tiktok butik alyn","media sosial butik","ada update di ig","ada update di tiktok","sosial media butik",
+        "update ig","update tiktok terbaru","konten terbaru butik","foto baru butik","media sosial terbaru",
+        "postingan terbaru","update social media","feed terbaru","video terbaru tiktok","posting terbaru ig",
+        "cek instagram","cek tiktok","konten baru","video terbaru","foto terbaru",
+        "media sosial alyn","update akun sosial","update ig terbaru","update tiktok alyn","konten terbaru ig"
+      ],
+      "responses": [
+        "Cek koleksi terbaru dan tips mix & match di Instagram @ButikAlyn dan TikTok @ButikAlyn. Jangan lupa follow ya!"
+      ]
+    },
+    {
+      "tag": "discount_negotiation",
+      "patterns": [
+        "bisa nego harga?","ada diskon tambahan?","boleh kurang?","harga bisa dinego?","kalau beli banyak bisa diskon?",
+        "minta harga terbaik dong","ada potongan harga?","bisa lebih murah?","ada promo khusus?","diskonnya bisa ditambah?",
+        "harga nego?","harga bisa kurang?","bisa dapat harga spesial?","ada diskon hari ini?","harga promo?",
+        "bisa dapat potongan?","ada penawaran harga?","harga bisa ditawar?","ada diskon untuk member?","bisa dapat harga terbaik?",
+        "harga diskon","negosiasi harga","bisa dapat potongan harga","diskon tambahan","harga promo khusus",
+        "harga bisa nego","promo bisa ditawar","potongan harga","negosiasi beli banyak","harga lebih murah"
+      ],
+      "responses": [
+        "Untuk harga sudah sesuai katalog, namun kamu bisa mendapatkan promo menarik untuk pembelian tertentu atau saat event khusus. Yuk cek promo yang sedang berlaku!"
+      ]
+    },
+    {
+      "tag": "order_cancellation",
+      "patterns": [
+        "bisa batalin pesanan?","saya mau cancel order","pesanan dibatalkan","ganti pesanan","salah pesan",
+        "cancel pembelian","saya ingin membatalkan pesanan","order saya mau dibatalkan","apakah pesanan bisa dibatalkan?","cara membatalkan pesanan",
+        "batalkan order","cancel order sekarang","membatalkan pembelian","order salah","ubah pesanan",
+        "cancel sekarang","pembatalan pesanan","cara cancel order","saya ingin cancel","pesanan ingin dibatalkan",
+        "cancel produk","batalkan pesanan online","batalin order","cancel dress","cancel kebaya",
+        "cancel aksesoris","mau batalin order","batalkan pembelian","cancel sekarang juga","ubah order"
+      ],
+      "responses": [
+        "Pembatalan pesanan bisa dilakukan sebelum barang dikirim. Silakan hubungi admin melalui WA 0812-3456-7890 dengan menyertakan nomor pesanan."
+      ]
+    }
+  ]
+}

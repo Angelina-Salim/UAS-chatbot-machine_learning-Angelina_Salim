@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butik Alyn Chatbot</title>
+    <style>
+        /* --- 1. SETUP VARIABEL WARNA  --- */
+        :root {
+            --bg-color: #FFF5E1;        /* Cream Background untuk Halaman */
+            --text-color: #333333;      /* Charcoal Text */
+            --cta-color: #FF7F50;       /* Coral (Tombol & Bubble User) */
+            --accent-color: #D8BFD8;    /* Lavender Thistle (Border Hiasan) */
+            --white: #ffffff;
+            --chat-user: #FF7F50;       /* Warna Bubble User */
+            --chat-bot: #F8E6E8;        /* Rose Gold Hint (Bubble Bot) */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* --- 2. CONTAINER UTAMA --- */
+        .chat-container {
+            width: 100%;
+            max-width: 400px;
+            height: 90vh; /* Tinggi diperbesar sedikit */
+            background-color: var(--white);
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border: 2px solid var(--accent-color); /* Border Lavender */
+        }
+
+        /* --- 3. HEADER --- */
+        .chat-header {
+            background-color: var(--white);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .chat-header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            color: var(--cta-color);
+            font-weight: 700;
+        }
+
+        .chat-header p {
+            margin: 5px 0 0;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        /* --- 4. AREA CHAT --- */
+        .chat-box {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background-color: #FAFAFA; /* Abu sangat muda agar bersih */
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Scrollbar Halus */
+        .chat-box::-webkit-scrollbar { width: 6px; }
+        .chat-box::-webkit-scrollbar-thumb { background-color: #ddd; border-radius: 10px; }
+
+        .message {
+            display: flex;
+            flex-direction: column;
+            max-width: 80%;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .message.user {
+            align-self: flex-end;
+            align-items: flex-end;
+        }
+
+        .message.bot {
+            align-self: flex-start;
+            align-items: flex-start;
+        }
+
+        .bubble {
+            padding: 12px 16px;
+            border-radius: 15px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+            position: relative;
+            word-wrap: break-word;
+        }
+
+        /* Styling Bubble User */
+        .message.user .bubble {
+            background-color: var(--chat-user);
+            color: white;
+            border-bottom-right-radius: 2px;
+        }
+
+        /* Styling Bubble Bot */
+        .message.bot .bubble {
+            background-color: var(--chat-bot);
+            color: var(--text-color);
+            border-bottom-left-radius: 2px;
+            border: 1px solid var(--accent-color);
+        }
+
+        /* --- 5. TYPING INDICATOR (Baru) --- */
+        .typing-indicator {
+            display: none; /* Default sembunyi */
+            font-size: 0.8rem;
+            color: #888;
+            margin-left: 20px;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        /* --- 6. INPUT AREA --- */
+        .input-area {
+            padding: 20px;
+            background-color: var(--white);
+            border-top: 1px solid #eee;
+            display: flex;
+            gap: 10px;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            padding: 12px 15px;
+            border: 2px solid var(--accent-color);
+            border-radius: 25px;
+            outline: none;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus {
+            border-color: var(--cta-color);
+        }
+
+        button {
+            background-color: var(--cta-color);
+            color: white;
+            border: none;
+            width: 50px; /* Lebar tetap agar bulat */
+            height: 50px; /* Tinggi sama dengan lebar */
+            padding: 0;
+            border-radius: 50%; /* Membuat tombol bulat sempurna */
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            background-color: #ff6b3d;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">
+        <h1>Butik Alyn ✨</h1>
+        <p>Fashion Assistant</p>
+    </div>
+    
+    <div class="chat-box" id="chatbox">
+        <div class="message bot">
+            <div class="bubble">Halo Kak! Selamat datang di Butik Alyn 🌸. Ada yang bisa saya bantu tentang koleksi terbaru kami?</div>
+        </div>
+    </div>
+
+    <div class="typing-indicator" id="typing-indicator">Butik Alyn sedang mengetik...</div>
+
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Tanya produk, harga, dll..." onkeypress="handleKeyPress(event)">
+        <button onclick="sendMessage()">➤</button>
+    </div>
+</div>
+
+<script>
+    function handleKeyPress(event) {
+        if (event.key === "Enter") {
+            sendMessage();
+        }
+    }
+
+    function sendMessage() {
+        var inputField = document.getElementById("userInput");
+        var message = inputField.value.trim();
+        var typingIndicator = document.getElementById("typing-indicator");
+        var chatbox = document.getElementById("chatbox");
+        
+        if (message === "") return;
+
+        // 1. Tampilkan pesan user di layar
+        var userDiv = document.createElement("div");
+        userDiv.className = "message user";
+        userDiv.innerHTML = `<div class="bubble">${message}</div>`;
+        chatbox.appendChild(userDiv);
+        
+        // Bersihkan input dan scroll ke bawah
+        inputField.value = "";
+        chatbox.scrollTop = chatbox.scrollHeight;
+
+        // 2. Tampilkan indikator mengetik
+        typingIndicator.style.display = "block";
+        chatbox.scrollTop = chatbox.scrollHeight;
+
+        // 3. Kirim ke backend Flask (GET method sesuai app.py kamu)
+        fetch(`/get?msg=${encodeURIComponent(message)}`)
+            .then(response => response.text())
+            .then(data => {
+                // Sembunyikan indikator mengetik
+                typingIndicator.style.display = "none";
+
+                // Tampilkan balasan Bot
+                var botDiv = document.createElement("div");
+                botDiv.className = "message bot";
+                
+                // Ubah newline menjadi <br> agar rapi
+                var formattedData = data.replace(/\n/g, '<br>');
+                botDiv.innerHTML = `<div class="bubble">${formattedData}</div>`;
+                
+                chatbox.appendChild(botDiv);
+                chatbox.scrollTop = chatbox.scrollHeight;
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                typingIndicator.style.display = "none";
+            });
+    }
+</script>
+
+</body>
+</html>
